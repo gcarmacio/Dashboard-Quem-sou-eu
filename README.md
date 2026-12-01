@@ -37,5 +37,4 @@ O dashboard cruza duas perguntas: **eu gosto?** e **eu faço?**
 
 Gabriel Carmacio Urias — [github.com/gcarmacio](https://github.com/gcarmacio)
 
-<img width="1494" height="786" alt="image" src="https://github.com/user-attachments/assets/55b170d0-7f92-4340-b769-b7fc9acd47cf" />
 
